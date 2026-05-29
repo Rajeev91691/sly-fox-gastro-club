@@ -195,3 +195,34 @@ function handleReservationSubmit(e) {
     console.log("Reservation Request Sent to Sly Fox Manager:");
     console.log("Name:", name, "| Phone:", phone, "| Guests:", guests, "| Schedule:", formattedDate, time);
 }
+
+// 📲 MOBILE TOUCH SWIPE CAROUSEL SCROLL DOT INDICATOR SYNCHRONIZER
+const slider = document.querySelector('.mobile-menu-slider');
+const dots = document.querySelectorAll('.dot');
+
+if (slider && dots.length > 0) {
+    slider.addEventListener('scroll', () => {
+        const scrollPosition = slider.scrollLeft + (slider.clientWidth / 2);
+        const slides = document.querySelectorAll('.mobile-menu-slide');
+        
+        let activeIndex = 0;
+        let minDiff = Infinity;
+        
+        slides.forEach((slide, idx) => {
+            const slideCenter = slide.offsetLeft + (slide.clientWidth / 2);
+            const diff = Math.abs(scrollPosition - slideCenter);
+            if (diff < minDiff) {
+                minDiff = diff;
+                activeIndex = idx;
+            }
+        });
+        
+        dots.forEach((dot, idx) => {
+            if (idx === activeIndex) {
+                dot.classList.add('active');
+            } else {
+                dot.classList.remove('active');
+            }
+        });
+    });
+}

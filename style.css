@@ -597,15 +597,15 @@ h1, h2, h3, h4 {
 .sheet-5 { z-index: 6; }
 .sheet-6 { z-index: 5; }
 
-/* Responsive Stacked Menu Fallback for Mobile Viewports */
+/* Responsive Touch-Swipe Slider Fallback for Mobile Viewports */
 .mobile-menu-stack {
     display: none;
     flex-direction: column;
-    gap: 30px;
+    gap: 20px;
     position: relative;
-    padding: 100px 24px;
+    padding: 80px 0 60px; /* Reset horizontal padding for full-bleed peeking slides */
     z-index: 2;
-    max-width: 800px;
+    max-width: 100%;
     margin: 0 auto;
     text-align: center;
 }
@@ -613,43 +613,97 @@ h1, h2, h3, h4 {
 .mobile-menu-stack h3 {
     font-size: 32px;
     color: var(--color-accent);
+    padding: 0 24px;
 }
 
-.mobile-menu-images-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 40px;
-    margin-top: 30px;
+.mobile-menu-stack .section-subtitle {
+    padding: 0 24px;
 }
 
-.mobile-menu-img-card {
+/* Mobile Touch Slider Container & Track */
+.mobile-menu-slider-wrapper {
+    width: 100%;
+    position: relative;
+    padding: 16px 0;
+}
+
+.mobile-menu-slider {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    gap: 16px;
+    padding: 10px 8%; /* Creates the perfect peek buffer on left/right edges */
+}
+
+/* Hide scrollbars globally */
+.mobile-menu-slider::-webkit-scrollbar {
+    display: none;
+}
+.mobile-menu-slider {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Individual Slide Card */
+.mobile-menu-slide {
+    flex: 0 0 84vw; /* Locks each slide width at 84% viewport width */
+    scroll-snap-align: center;
     display: flex;
     flex-direction: column;
     gap: 12px;
     border: var(--border-hairline);
     padding: 16px;
     background-color: var(--color-bg-card);
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .m-page-tag {
-    font-size: 11px;
+    font-size: 10px;
     color: var(--color-accent);
     font-weight: 500;
-    letter-spacing: 2px;
+    letter-spacing: 1.5px;
     text-align: left;
+    text-transform: uppercase;
 }
 
-.mobile-menu-img-card img {
+.mobile-menu-slide img {
     width: 100%;
     height: auto;
-    object-fit: contain;
+    aspect-ratio: 3/4; /* Matches vertical physical menu sheets ratio */
+    object-fit: fill;
     border: 1px solid rgba(255,255,255,0.05);
     cursor: pointer;
-    transition: transform 0.3s ease;
+    transition: opacity 0.3s ease;
 }
 
-.mobile-menu-img-card img:active {
-    transform: scale(0.98);
+.mobile-menu-slide img:active {
+    opacity: 0.85;
+}
+
+/* Slider Pagination Indicator Dots */
+.slider-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    padding: 0 24px;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.15);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dot.active {
+    background-color: var(--color-accent);
+    width: 18px;
+    border-radius: 3px;
 }
 
 /* Mobile Zoom Lightbox Overlay styling */

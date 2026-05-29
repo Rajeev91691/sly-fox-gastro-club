@@ -1130,7 +1130,11 @@ input[type="range"]::-webkit-slider-thumb {
         grid-template-columns: 1fr;
     }
     
-    /* Hide 3D book on small/tablet devices, enable clean responsive list */
+    /* Hide 3D book runway and sticky viewport on mobile to prevent empty space bugs */
+    .scroll-pin-wrapper {
+        display: none;
+    }
+    
     .book-viewport {
         display: none;
     }

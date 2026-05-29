@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sly Fox Gastro Club | Salt Lake Sector V</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Welcome to Sly Fox Gastro Club. Salt Lake Sector V's premium destination for authentic Indian & Italian fusion fare, curated mixology, and sophisticated evening acoustic beats.">
+    <!-- Google Fonts - Luxury Editorial Style -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons for UI -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="editorial-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">SLY FOX</a>
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link active">Introduction</a>
+                <a href="#vibe" class="nav-link">The Lounge</a>
+                <a href="#palette" class="nav-link">The Menu</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#booking-section" class="nav-link">Reservations</a>
+            </nav>
+            <button class="btn btn-primary" onclick="openModal()">
+                Book a Table
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section with Cover Background -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-container">
+                <span class="sub-label">SECTOR V, SALT LAKE</span>
+                <h1>Find Your <br><span class="italic-serif">Corner</span></h1>
+                <p class="hero-desc">
+                    A sanctuary of warm wood, soft lighting, and high ceilings tucked inside Globsyn Crystals. We serve honest Indian & Italian plates alongside meticulously balanced cocktails—crafted for those who value quiet conversations and a slower pace.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-lg" onclick="openModal()">
+                        Reserve a Table
+                    </button>
+                    <a href="#palette" class="btn btn-outline btn-lg">Explore the Menu</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vibe / The Lounge Section -->
+        <section id="vibe" class="vibe-section">
+            <div class="section-meta">
+                <span class="section-tag">THE LOUNGE</span>
+                <h2>Cozy Elegance. Refined Acoustics.</h2>
+            </div>
+            
+            <div class="vibe-grid">
+                <!-- Large Image Card -->
+                <div class="vibe-image-card">
+                    <div class="vibe-image-overlay"></div>
+                    <img src="assets/images/interior.png" alt="Warm candlelit interior of Sly Fox restaurant lounge" class="vibe-bg-img">
+                    <div class="vibe-img-content">
+                        <h3>Step Past the Noise</h3>
+                        <p>Enjoy warm, attentive hospitality, premium valet services, and a gorgeous social dining space with custom ambient lighting and soft acoustics—crafted for Kolkata's tastemakers.</p>
+                    </div>
+                </div>
+                
+                <!-- Live Event Scheduler -->
+                <div class="vibe-scheduler">
+                    <h3 class="schedule-title">Weekly Lounge Sessions</h3>
+                    
+                    <div class="schedule-list">
+                        <div class="schedule-item active">
+                            <div class="sched-day">
+                                <span class="day">Fri</span>
+                                <span class="status">Tonight</span>
+                            </div>
+                            <div class="sched-detail">
+                                <h4>Acoustic Lounge Sessions</h4>
+                                <p>Unplugged live performances featuring local singer-songwriters covering classic jazz and rock.</p>
+                            </div>
+                            <div class="sched-time">8:30 PM onwards</div>
+                        </div>
+
+                        <div class="schedule-item">
+                            <div class="sched-day">
+                                <span class="day">Sat</span>
+                            </div>
+                            <div class="sched-detail">
+                                <h4>Vintage & Vinyl Soul</h4>
+                                <p>Curated old-school vinyl records and late-night retro mixes to ease your weekend.</p>
+                            </div>
+                            <div class="sched-time">9:00 PM onwards</div>
+                        </div>
+
+                        <div class="schedule-item">
+                            <div class="sched-day">
+                                <span class="day">Wed</span>
+                            </div>
+                            <div class="sched-detail">
+                                <h4>Mid-Week Jazz & Bourbon</h4>
+                                <p>Slow-tempo jazz grooves paired with curated tasting flights of premium aged bourbon.</p>
+                            </div>
+                            <div class="sched-time">7:30 PM onwards</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Palette / 3D Scroll-Flip Book Menu Section -->
+        <section id="palette" class="menu-section">
+            
+            <!-- Parent Scroll Pin Runway -->
+            <div class="scroll-pin-wrapper">
+                
+                <!-- Sticky Viewport centered in screen -->
+                <div class="book-viewport">
+                    <div class="section-meta text-center">
+                        <span class="section-tag">CURATED MENU</span>
+                        <h2>The Menu Book</h2>
+                        <p class="section-subtitle">Scroll down slowly to turn the pages and read our actual printed menu.</p>
+                    </div>
+                    
+                    <div class="book-container">
+                        <div class="book-mesh" id="menu-book">
+                            
+                            <!-- Left Cover Board (Fixed background) -->
+                            <div class="book-page cover-back-left">
+                                <div class="cover-design">
+                                    <h3>SLY FOX</h3>
+                                    <p>KOLKATA</p>
+                                </div>
+                            </div>
+
+                            <!-- Sheet 1 (Pages 1 & 2) -->
+                            <div class="book-page sheet-1" id="sheet-1">
+                                <div class="page-side front-side">
+                                    <img src="assets/images/menu_1.png" alt="Sly Fox Menu Page 1" class="menu-image-element">
+                                </div>
+                                <div class="page-side back-side">
+                                    <img src="assets/images/menu_2.png" alt="Sly Fox Menu Page 2" class="menu-image-element">
+                                </div>
+                            </div>
+
+                            <!-- Sheet 2 (Pages 3 & 4) -->
+                            <div class="book-page sheet-2" id="sheet-2">
+                                <div class="page-side front-side">
+                                    <img src="assets/images/menu_3.png" alt="Sly Fox Menu Page 3" class="menu-image-element">
+                                </div>
+                                <div class="page-side back-side">
+                                    <img src="assets/images/menu_4.png" alt="Sly Fox Menu Page 4" class="menu-image-element">
+                                </div>
+                            </div>
+
+                            <!-- Sheet 3 (Pages 5 & 6) -->
+                            <div class="book-page sheet-3" id="sheet-3">
+                                <div class="page-side front-side">
+                                    <img src="assets/images/menu_5.png" alt="Sly Fox Menu Page 5" class="menu-image-element">
+                                </div>
+                                <div class="page-side back-side">
+                                    <img src="assets/images/menu_6.png" alt="Sly Fox Menu Page 6" class="menu-image-element">
+                                </div>
+                            </div>
+
+                            <!-- Sheet 4 (Pages 7 & 8) -->
+                            <div class="book-page sheet-4" id="sheet-4">
+                                <div class="page-side front-side">
+                                    <img src="assets/images/menu_7.png" alt="Sly Fox Menu Page 7" class="menu-image-element">
+                                </div>
+                                <div class="page-side back-side">
+                                    <img src="assets/images/menu_8.png" alt="Sly Fox Menu Page 8" class="menu-image-element">
+                                </div>
+                            </div>
+
+                            <!-- Sheet 5 (Pages 9 & 10) -->
+                            <div class="book-page sheet-5" id="sheet-5">
+                                <div class="page-side front-side">
+                                    <img src="assets/images/menu_9.png" alt="Sly Fox Menu Page 9" class="menu-image-element">
+                                </div>
+                                <div class="page-side back-side">
+                                    <img src="assets/images/menu_10.png" alt="Sly Fox Menu Page 10" class="menu-image-element">
+                                </div>
+                            </div>
+
+                            <!-- Sheet 6 (Pages 11 & 12) -->
+                            <div class="book-page sheet-6" id="sheet-6">
+                                <div class="page-side front-side">
+                                    <img src="assets/images/menu_11.png" alt="Sly Fox Menu Page 11" class="menu-image-element">
+                                </div>
+                                <div class="page-side back-side">
+                                    <img src="assets/images/menu_12.png" alt="Sly Fox Menu Page 12" class="menu-image-element">
+                                </div>
+                            </div>
+
+                            <!-- Right Cover Board (Fixed background backplate) -->
+                            <div class="book-page cover-back-right">
+                                <div class="cover-design">
+                                    <h3>SLY FOX</h3>
+                                    <p>BON APPÉTIT</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Responsive Stacked Menu (Clean fallback since 3D Books don't work on mobile ratios) -->
+            <div class="mobile-menu-stack">
+                <h3>Our Menu</h3>
+                <p class="section-subtitle mb-4">Tap on pages to expand and zoom.</p>
+                <div class="mobile-menu-images-grid">
+                    <div class="mobile-menu-img-card">
+                        <span class="m-page-tag">PAGE 1</span>
+                        <img src="assets/images/menu_1.png" alt="Sly Fox Menu Page 1" onclick="zoomMobileImage(this)">
+                    </div>
+                    <div class="mobile-menu-img-card">
+                        <span class="m-page-tag">PAGE 2</span>
+                        <img src="assets/images/menu_2.png" alt="Sly Fox Menu Page 2" onclick="zoomMobileImage(this)">
+                    </div>
+                    <div class="mobile-menu-img-card">
+                        <span class="m-page-tag">PAGE 3</span>
+                        <img src="assets/images/menu_3.png" alt="Sly Fox Menu Page 3" onclick="zoomMobileImage(this)">
+                    </div>
+                    <div class="mobile-menu-img-card">
+                        <span class="m-page-tag">PAGE 4</span>
+                        <img src="assets/images/menu_4.png" alt="Sly Fox Menu Page 4" onclick="zoomMobileImage(this)">
+                    </div>
+                    <div class="mobile-menu-img-card">
+                        <span class="m-page-tag">PAGE 5</span>
+                        <img src="assets/images/menu_5.png" alt="Sly Fox Menu Page 5" onclick="zoomMobileImage(this)">
+                    </div>
+                    <div class="mobile-menu-img-card">
+                        <span class="m-page-tag">PAGE 6</span>
+                        <img src="assets/images/menu_6.png" alt="Sly Fox Menu Page 6" onclick="zoomMobileImage(this)">
+                    </div>
+                    <div class="mobile-menu-img-card">
+                        <span class="m-page-tag">PAGE 7</span>
+                        <img src="assets/images/menu_7.png" alt="Sly Fox Menu Page 7" onclick="zoomMobileImage(this)">
+                    </div>
+                    <div class="mobile-menu-img-card">
+                        <span class="m-page-tag">PAGE 8</span>
+                        <img src="assets/images/menu_8.png" alt="Sly Fox Menu Page 8" onclick="zoomMobileImage(this)">
+                    </div>
+                    <div class="mobile-menu-img-card">
+                        <span class="m-page-tag">PAGE 9</span>
+                        <img src="assets/images/menu_9.png" alt="Sly Fox Menu Page 9" onclick="zoomMobileImage(this)">
+                    </div>
+                    <div class="mobile-menu-img-card">
+                        <span class="m-page-tag">PAGE 10</span>
+                        <img src="assets/images/menu_10.png" alt="Sly Fox Menu Page 10" onclick="zoomMobileImage(this)">
+                    </div>
+                    <div class="mobile-menu-img-card">
+                        <span class="m-page-tag">PAGE 11</span>
+                        <img src="assets/images/menu_11.png" alt="Sly Fox Menu Page 11" onclick="zoomMobileImage(this)">
+                    </div>
+                    <div class="mobile-menu-img-card">
+                        <span class="m-page-tag">PAGE 12</span>
+                        <img src="assets/images/menu_12.png" alt="Sly Fox Menu Page 12" onclick="zoomMobileImage(this)">
+                    </div>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- Guest Reviews Section (Derived from Real Google Maps Data) -->
+        <section id="reviews" class="reviews-section">
+            <div class="section-meta text-center">
+                <span class="section-tag">TESTIMONIALS</span>
+                <h2>From The Dining Room</h2>
+                <p class="section-subtitle">A collection of shared dining experiences from our patrons on Google.</p>
+            </div>
+            
+            <div class="reviews-grid">
+                <!-- Review 1 -->
+                <div class="review-card glass-card">
+                    <div class="review-header">
+                        <div class="reviewer-meta">
+                            <h4>Neelanjan Bhar</h4>
+                            <span class="rev-tag">Local Guide</span>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                    <p class="review-text">
+                        "I along with my family visited Slyfox Gastro Pub twice, and overall it was a pleasant experience. We tried their Chicken Sausage pizza, Zafrani Murgh Tikka Kebab, and Alfredo Penne Pasta with chicken. The pizza and kebab were really delicious."
+                    </p>
+                    <span class="review-date">5 Months Ago &bull; Google Maps Review</span>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-card glass-card">
+                    <div class="review-header">
+                        <div class="reviewer-meta">
+                            <h4>Anuradha</h4>
+                            <span class="rev-tag">Local Guide</span>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                    <p class="review-text">
+                        "Lovely place. We had spring rolls and nachos for starters, and Nalli Nihari with naan and chicken hakka noodles, followed by a serving of Tiramisu and Sizzling brownie sundae. All food items passed the test beautifully, and the team provided wonderful service."
+                    </p>
+                    <span class="review-date">7 Months Ago &bull; Google Maps Review</span>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-card glass-card">
+                    <div class="review-header">
+                        <div class="reviewer-meta">
+                            <h4>Patron Perspectives</h4>
+                            <span class="rev-tag">Verified Diner</span>
+                        </div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                    <p class="review-text">
+                        "Amazing experience. Everything is right about the place—from the aesthetic wood paneling and courterous hospitality staff to the prompt service once we placed our order. The cocktails are superb and the music volume is pitched perfectly."
+                    </p>
+                    <span class="review-date">1 Year Ago &bull; Google Maps Review</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section Block -->
+        <section id="booking-section" class="booking-cta-section">
+            <div class="cta-box">
+                <h2>Secure Your Reservation</h2>
+                <p>Reserve your table in advance. Direct bookings enjoy absolute priority seating with zero reservation fees or hidden cover charges.</p>
+                <button class="btn btn-primary btn-lg" onclick="openModal()">
+                    Request Table Booking
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">SLY FOX</a>
+                <p>A sophisticated lounge and culinary destination serving Indian & Italian fusion fare with a premium bar. Nestled in the heart of Salt Lake, Bidhannagar.</p>
+            </div>
+            
+            <div class="footer-hours">
+                <h4>Lounge Hours</h4>
+                <p><strong>Every Day:</strong> 12:00 PM – 11:00 PM</p>
+                <p class="valet-note"><i class="fa-solid fa-car"></i> Complimentary Valet Parking Available</p>
+            </div>
+            
+            <div class="footer-contact">
+                <h4>Reservations & Location</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Podium Level, Globsyn Crystals, Block EP, Sector V, Salt Lake, Kolkata - 700091</p>
+                <p><i class="fa-solid fa-phone"></i> +91 98311 84447 / 033 4602 5151</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sly Fox Gastro Club. Redesigned with clean, elegant aesthetics using real local details.</p>
+        </div>
+    </footer>
+
+    <!-- Minimalist Table Booking Modal Drawer -->
+    <div id="booking-modal" class="modal-overlay">
+        <div class="modal-card">
+            <button class="modal-close-btn" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+            
+            <!-- Standard Form Screen -->
+            <div id="modal-form-screen">
+                <h3>Request a Table</h3>
+                <p class="modal-subtitle">Bypass third-party apps. Direct reservations receive priority.</p>
+                
+                <form id="reservation-form" onsubmit="handleReservationSubmit(event)">
+                    <!-- Name Input -->
+                    <div class="form-group">
+                        <label for="booking-name">Full Name</label>
+                        <input type="text" id="booking-name" placeholder="E.g., Amit Sen" required>
+                    </div>
+
+                    <!-- Phone Input -->
+                    <div class="form-group">
+                        <label for="booking-phone">Phone Number</label>
+                        <input type="tel" id="booking-phone" placeholder="E.g., +91 98300 XXXXX" required>
+                    </div>
+
+                    <!-- Date & Time Grid -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-date">Date</label>
+                            <input type="date" id="booking-date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="booking-time">Time</label>
+                            <select id="booking-time" required>
+                                <option value="12:00 PM">12:00 PM</option>
+                                <option value="1:30 PM">1:30 PM</option>
+                                <option value="7:00 PM">7:00 PM</option>
+                                <option value="8:00 PM" selected>8:00 PM</option>
+                                <option value="9:30 PM">9:30 PM</option>
+                                <option value="10:30 PM">10:30 PM</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Guest Count Selection -->
+                    <div class="form-group">
+                        <label for="booking-guests">Guests: <span id="guests-count-val">4</span></label>
+                        <input type="range" id="booking-guests" min="1" max="12" value="4" oninput="document.getElementById('guests-count-val').innerText = this.value">
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn btn-primary btn-block">
+                        Submit Reservation Request
+                    </button>
+                </form>
+            </div>
+
+            <!-- Success Receipt Screen -->
+            <div id="modal-success-screen" class="hidden">
+                <div class="success-icon-wrapper">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h3>Reservation Requested</h3>
+                <p class="modal-subtitle">Your direct request has been logged successfully.</p>
+                
+                <div class="booking-receipt">
+                    <p><strong>Name:</strong> <span id="receipt-name">Amit Sen</span></p>
+                    <p><strong>Table For:</strong> <span id="receipt-guests">4 Guests</span></p>
+                    <p><strong>Schedule:</strong> <span id="receipt-schedule">May 29 at 8:00 PM</span></p>
+                </div>
+
+                <!-- Instant WhatsApp Call to Action -->
+                <a href="#" id="whatsapp-direct-link" target="_blank" class="btn btn-whatsapp btn-block">
+                    <i class="fa-brands fa-whatsapp"></i> Confirm via WhatsApp
+                </a>
+                
+                <button class="btn btn-outline btn-block mt-3" onclick="closeModal()">
+                    Close Window
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Zoom Fullscreen Lightbox Overlay -->
+    <div id="mobile-lightbox" class="lightbox-overlay" onclick="closeMobileZoom()">
+        <img id="lightbox-img" src="" alt="Zoomed Menu Page">
+        <button class="lightbox-close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <!-- Vanilla Javascript Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
